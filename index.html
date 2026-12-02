@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema de mantenimiento</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>Sistema de mantenimiento</h1>
+
+<h2>Nueva solicitud</h2>
+
+<form id="formulario">
+
+<div class="campos">
+<div>
+<label>Código:</label>
+<input type="text" id="codigo" placeholder="M001">
+</div>
+
+<div>
+<label>Nombre del equipo:</label>
+<input type="text" id="nombre" placeholder="Portátil oficina">
+</div>
+
+<div>
+<label>Tipo de equipo:</label>
+<select id="tipo">
+<option value="">Seleccione</option>
+<option value="E01">Computador de escritorio</option>
+<option value="E02">Computador portátil</option>
+<option value="E03">Impresora</option>
+<option value="E04">Equipo de red</option>
+<option value="E05">Servidor</option>
+</select>
+</div>
+
+<div>
+<label>Horas estimadas:</label>
+<input type="number" id="horas" placeholder="2">
+</div>
+
+<div>
+<label>Nivel de afectación:</label>
+<input type="number" id="nivel" min="1" max="5" placeholder="1 a 5">
+</div>
+</div>
+
+<button type="submit">Registrar solicitud</button>
+
+</form>
+
+<hr>
+
+<h2>Consultar solicitudes</h2>
+
+<div class="consultas">
+
+<select id="filtro">
+<option value="Todas">Todas</option>
+<option value="Baja">Baja</option>
+<option value="Media">Media</option>
+<option value="Alta">Alta</option>
+</select>
+
+<input type="text" id="buscarCodigo" placeholder="Buscar código">
+
+<button type="button" id="buscar">Buscar</button>
+
+</div>
+
+<p id="mensajeBusqueda"></p>
+
+<div class="tabla">
+<table>
+<thead>
+<tr>
+<th>Código</th>
+<th>Equipo</th>
+<th>Tipo</th>
+<th>Horas</th>
+<th>Prioridad</th>
+<th>Costo</th>
+</tr>
+</thead>
+
+<tbody id="tablaSolicitudes"></tbody>
+</table>
+</div>
+
+<h2>Equipos registrados</h2>
+<p id="listaEquipos">No hay equipos registrados.</p>
+
+<hr>
+
+<h2>Resumen general</h2>
+
+<div class="resumen">
+<p>Solicitudes: <span id="totalSolicitudes">0</span></p>
+<p>Prioridad alta: <span id="totalAltas">0</span></p>
+<p>Horas estimadas: <span id="totalHoras">0</span></p>
+<p>Costo total: <span id="totalCosto">$0</span></p>
+</div>
+
+<button type="button" id="limpiar" class="limpiar">
+Limpiar registros
+</button>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+body {
+font-family: Arial, sans-serif;
+background-color: #eeeeee;
+margin: 0;
+padding: 20px;
+}
+
+.contenedor {
+background-color: white;
+max-width: 950px;
+margin: auto;
+padding: 25px;
+border-radius: 12px;
+}
+
+h1 {
+text-align: center;
+color: #66937e;
+}
+
+h2 {
+color: #66937e;
+font-size: 20px;
+}
+
+.campos {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 15px;
+}
+
+label {
+display: block;
+margin-bottom: 5px;
+}
+
+input, select {
+width: 100%;
+padding: 10px;
+box-sizing: border-box;
+border: 1px solid #cccccc;
+border-radius: 5px;
+}
+
+button {
+background-color: #66937e;
+color: white;
+border: none;
+padding: 12px 20px;
+margin-top: 15px;
+border-radius: 5px;
+cursor: pointer;
+}
+
+button:hover {
+background-color: #66937e;
+}
+
+.consultas {
+display: flex;
+gap: 10px;
+}
+
+.consultas input,
+.consultas select {
+flex: 1;
+}
+
+.tabla {
+overflow-x: auto;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 15px;
+}
+
+th, td {
+border: 1px solid #cccccc;
+padding: 10px;
+text-align: center;
+}
+
+th {
+background-color: #dce9f5;
+}
+
+.resumen {
+background-color: #e8f5ee;
+padding: 15px;
+border-radius: 8px;
+}
+
+.limpiar {
+background-color: #d40117;
+}
+
+@media (max-width: 650px) {
+.campos {
+grid-template-columns: 1fr;
+}
+
+.consultas {
+flex-direction: column;
+}
+}
